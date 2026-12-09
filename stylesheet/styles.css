@@ -2656,3 +2656,136 @@ input, select, textarea {
     }
 
 }
+
+
+/* =================================
+   EVENTS PAGE - TWO UPCOMING EVENTS
+================================= */
+
+.events-side-title {
+    font-family: 'Oswald', sans-serif;
+    color: #ffcc00;
+    text-align: center;
+    font-size: 1.5rem;
+    margin-bottom: 25px;
+    letter-spacing: 2px;
+}
+
+.event-pair-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    width: 100%;
+}
+
+.event-mini-card {
+    background: #171717;
+    border: 1px solid #333;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    transition: 0.3s ease;
+    min-width: 0;
+}
+
+.event-mini-card:hover {
+    border-color: #e62222;
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(230, 34, 34, 0.2);
+}
+
+.event-mini-poster {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    background: #050505;
+    border-radius: 7px;
+    margin-bottom: 15px;
+}
+
+.mini-event-category {
+    display: block;
+    color: #ffcc00;
+    font-size: 0.65rem;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.event-mini-card h4 {
+    color: #fff;
+    font-family: 'Oswald', sans-serif;
+    font-size: 1.1rem;
+    margin-bottom: 12px;
+}
+
+.event-mini-card p {
+    color: #ccc;
+    font-size: 0.8rem;
+    margin: 7px 0;
+}
+
+.event-mini-card .event-countdown {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 5px;
+    margin-top: 18px;
+}
+
+.event-mini-card .countdown-unit {
+    padding: 8px 2px;
+    background: #242424;
+    border-bottom: 2px solid #e62222;
+    border-radius: 5px;
+}
+
+.event-mini-card .countdown-unit span {
+    font-size: 1.15rem;
+    color: #ffcc00;
+}
+
+.event-mini-card .countdown-unit small {
+    font-size: 0.5rem;
+}
+
+.event-mini-card .event-status {
+    font-size: 0.7rem;
+    margin-top: 10px;
+    color: #ffcc00;
+}
+
+/* TABLET AND MOBILE */
+
+@media (max-width: 900px) {
+
+    .event-card {
+        flex-direction: column;
+        padding: 25px;
+    }
+
+    .event-card hr {
+        display: none;
+    }
+
+    .countdown-wrapper {
+        width: 100%;
+        min-width: 0;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .event-pair-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .event-mini-poster {
+        height: auto;
+        max-height: 350px;
+    }
+
+    .event-mini-card {
+        padding: 18px;
+    }
+
+}
