@@ -2451,3 +2451,208 @@ input, select, textarea {
     padding: 3px 10px;
     border-radius: 20px;
 }
+
+
+
+
+/* =====================================
+   BLAZE ALLSTARZ UPCOMING EVENTS
+===================================== */
+
+.upcoming-events-section {
+    padding: 90px 5%;
+    background: linear-gradient(180deg, #050505, #111);
+    border-top: 3px solid #e62222;
+    border-bottom: 3px solid #e62222;
+}
+
+.upcoming-header {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.event-badge {
+    display: inline-block;
+    color: #ffd700;
+    border: 1px solid #ffd700;
+    padding: 7px 20px;
+    letter-spacing: 3px;
+    font-size: 0.75rem;
+    margin-bottom: 15px;
+}
+
+.upcoming-header h2 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 2.8rem;
+    color: #e62222;
+    letter-spacing: 3px;
+}
+
+.upcoming-header p {
+    color: #aaa;
+    margin-top: 10px;
+}
+
+.upcoming-events-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 35px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.upcoming-event-card {
+    background: #101010;
+    border: 1px solid #292929;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.4s ease;
+}
+
+.upcoming-event-card:hover {
+    transform: translateY(-8px);
+    border-color: #e62222;
+    box-shadow: 0 15px 40px rgba(230, 34, 34, 0.2);
+}
+
+.event-poster {
+    width: 100%;
+    background: #000;
+    overflow: hidden;
+}
+
+.event-poster img {
+    width: 100%;
+    height: auto;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.upcoming-event-card:hover .event-poster img {
+    transform: scale(1.02);
+}
+
+.event-information {
+    padding: 30px;
+}
+
+.event-category {
+    color: #ffd700;
+    font-size: 0.7rem;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.event-information h3 {
+    font-family: 'Oswald', sans-serif;
+    color: #fff;
+    font-size: 1.8rem;
+    margin: 12px 0;
+}
+
+.event-description {
+    color: #aaa;
+    font-size: 0.9rem;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.event-meta {
+    border-top: 1px solid #292929;
+    border-bottom: 1px solid #292929;
+    padding: 15px 0;
+    margin-bottom: 25px;
+}
+
+.event-meta p {
+    color: #ddd;
+    font-size: 0.85rem;
+    margin: 8px 0;
+}
+
+.event-countdown {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    margin-top: 20px;
+}
+
+.countdown-unit {
+    flex: 1;
+    text-align: center;
+    background: #1b1b1b;
+    border-bottom: 3px solid #e62222;
+    border-radius: 7px;
+    padding: 12px 5px;
+}
+
+.countdown-unit span {
+    display: block;
+    color: #ffd700;
+    font-family: 'Oswald', sans-serif;
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.countdown-unit small {
+    display: block;
+    color: #aaa;
+    font-size: 0.65rem;
+    letter-spacing: 1px;
+}
+
+.event-status {
+    color: #ffd700;
+    text-align: center;
+    font-weight: bold;
+    margin-top: 15px;
+    font-size: 0.85rem;
+}
+
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+    .upcoming-events-section {
+        padding: 60px 5%;
+    }
+
+    .upcoming-header h2 {
+        font-size: 2rem;
+    }
+
+    .upcoming-events-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .event-information {
+        padding: 22px;
+    }
+
+    .event-information h3 {
+        font-size: 1.5rem;
+    }
+
+    .countdown-unit span {
+        font-size: 1.6rem;
+    }
+
+}
+
+@media (max-width: 380px) {
+
+    .countdown-unit {
+        padding: 10px 2px;
+    }
+
+    .countdown-unit span {
+        font-size: 1.3rem;
+    }
+
+    .countdown-unit small {
+        font-size: 0.55rem;
+    }
+
+}

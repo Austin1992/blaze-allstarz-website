@@ -747,3 +747,89 @@ function switchTheme(e) {
 }
 
 toggleSwitch.addEventListener('change', switchTheme, false); */
+
+
+// =====================================
+// BLAZE ALLSTARZ MULTIPLE EVENT COUNTDOWN
+// =====================================
+
+function startEventCountdowns() {
+
+    const countdowns = document.querySelectorAll('[data-countdown]');
+
+    function updateCountdowns() {
+
+        countdowns.forEach(timer => {
+
+            const targetDate = new Date(
+                timer.dataset.countdown
+            ).getTime();
+
+            const now = Date.now();
+
+            const difference = targetDate - now;
+
+            const card = timer.closest('.upcoming-event-card');
+            const status = card.querySelector('.event-status');
+
+            if (difference <= 0) {
+
+                timer.style.display = 'none';
+
+                if (status) {
+                    status.textContent = 'EVENT HAS STARTED!';
+                }
+
+                return;
+            }
+
+            const days = Math.floor(
+                difference / (1000 * 60 * 60 * 24)
+            );
+
+            const hours = Math.floor(
+                (difference % (1000 * 60 * 60 * 24)) /
+                (1000 * 60 * 60)
+            );
+
+            const minutes = Math.floor(
+                (difference % (1000 * 60 * 60)) /
+                (1000 * 60)
+            );
+
+            const seconds = Math.floor(
+                (difference % (1000 * 60)) / 1000
+            );
+
+            timer.querySelector('[data-days]').textContent =
+                String(days).padStart(2, '0');
+
+            timer.querySelector('[data-hours]').textContent =
+                String(hours).padStart(2, '0');
+
+            timer.querySelector('[data-minutes]').textContent =
+                String(minutes).padStart(2, '0');
+
+            timer.querySelector('[data-seconds]').textContent =
+                String(seconds).padStart(2, '0');
+
+            if (status) {
+                status.textContent = 'COUNTDOWN TO EVENT';
+            }
+
+        });
+
+    }
+
+    updateCountdowns();
+
+    setInterval(updateCountdowns, 1000);
+
+}
+
+
+// INITIALIZE EVENT COUNTDOWNS
+
+document.addEventListener('DOMContentLoaded', () => {
+    startEventCountdowns();
+});
