@@ -686,37 +686,50 @@ document.addEventListener('DOMContentLoaded', () => {
 
 
 
-const scriptURL = 'https://script.google.com/macros/s/AKfycbziDxIBGymXn7d-2ytuOlO7oS_z5K--JqOvzDkdaWdvaaJS9Fosp854Z09Ugl_ZGp4c/exec'; // Replace with your URL
+const scriptURL = 'https://script.google.com/macros/s/AKfycbziDxIBGymXn7d-2ytuOlO7oS_z5K--JqOvzDkdaWdvaaJS9Fosp854Z09Ugl_ZGp4c/exec';
+
 const form = document.forms['contact-form'];
 const btn = document.getElementById('submit-btn');
 
-form.addEventListener('submit', e => {
-  e.preventDefault();
-  
-  // Visual feedback: disable button so they don't click twice
-  btn.disabled = true;
-  btn.innerText = "Registering...";
-  btn.style.backgroundColor = "#555";
+// Only execute if the contact form exists
+if (form && btn) {
 
-  fetch(scriptURL, { 
-    method: 'POST', 
-    body: new FormData(form)
-  })
-  .then(response => {
-      // Success feedback
-      alert("Success! You are now in the Blaze AllStarz Database.");
-      btn.innerText = "APPLICATION SENT";
-      btn.style.backgroundColor = "#28a745"; // Success Green
-      form.reset();
-  })
-  .catch(error => {
-      // Error feedback
-      console.error('Error!', error.message);
-      alert("Something went wrong. Please try again.");
-      btn.disabled = false;
-      btn.innerText = "SEND APPLICATION";
-  });
-});
+    form.addEventListener('submit', e => {
+
+        e.preventDefault();
+
+        btn.disabled = true;
+        btn.innerText = "Registering...";
+        btn.style.backgroundColor = "#555";
+
+        fetch(scriptURL, {
+            method: 'POST',
+            body: new FormData(form)
+        })
+        .then(response => {
+
+            alert("Success! You are now in the Blaze AllStarz Database.");
+
+            btn.innerText = "APPLICATION SENT";
+            btn.style.backgroundColor = "#28a745";
+
+            form.reset();
+
+        })
+        .catch(error => {
+
+            console.error('Error!', error.message);
+
+            alert("Something went wrong. Please try again.");
+
+            btn.disabled = false;
+            btn.innerText = "SEND APPLICATION";
+
+        });
+
+    });
+
+}
 
 
 /*
