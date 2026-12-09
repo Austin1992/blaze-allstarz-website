@@ -764,6 +764,7 @@ toggleSwitch.addEventListener('change', switchTheme, false); */
 
 // =====================================
 // BLAZE ALLSTARZ MULTIPLE EVENT COUNTDOWN
+// Supports Homepage AND Events Page
 // =====================================
 
 function startEventCountdowns() {
@@ -778,11 +779,15 @@ function startEventCountdowns() {
                 timer.dataset.countdown
             ).getTime();
 
-            const now = Date.now();
+            const difference = targetDate - Date.now();
 
-            const difference = targetDate - now;
+            // Support both homepage and events page cards
+            const card = timer.closest(
+                '.upcoming-event-card, .event-mini-card'
+            );
 
-            const card = timer.closest('.upcoming-event-card');
+            if (!card) return;
+
             const status = card.querySelector('.event-status');
 
             if (difference <= 0) {
@@ -814,17 +819,15 @@ function startEventCountdowns() {
                 (difference % (1000 * 60)) / 1000
             );
 
-            timer.querySelector('[data-days]').textContent =
-                String(days).padStart(2, '0');
+            const daysEl = timer.querySelector('[data-days]');
+            const hoursEl = timer.querySelector('[data-hours]');
+            const minutesEl = timer.querySelector('[data-minutes]');
+            const secondsEl = timer.querySelector('[data-seconds]');
 
-            timer.querySelector('[data-hours]').textContent =
-                String(hours).padStart(2, '0');
-
-            timer.querySelector('[data-minutes]').textContent =
-                String(minutes).padStart(2, '0');
-
-            timer.querySelector('[data-seconds]').textContent =
-                String(seconds).padStart(2, '0');
+            if (daysEl) daysEl.textContent = String(days).padStart(2, '0');
+            if (hoursEl) hoursEl.textContent = String(hours).padStart(2, '0');
+            if (minutesEl) minutesEl.textContent = String(minutes).padStart(2, '0');
+            if (secondsEl) secondsEl.textContent = String(seconds).padStart(2, '0');
 
             if (status) {
                 status.textContent = 'COUNTDOWN TO EVENT';
