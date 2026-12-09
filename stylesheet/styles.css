@@ -3030,3 +3030,117 @@ input, select, textarea {
     }
 
 }
+
+/* =================================
+   HERO SECTION FINAL REFINEMENTS
+================================= */
+
+/* Desktop and general layout */
+
+.hero {
+    min-height: 100vh;
+    height: auto;
+    box-sizing: border-box;
+
+    padding: 125px 6% 40px;
+
+    justify-content: center;
+}
+
+/* Headline and caption alignment */
+
+.hero .hero-content {
+    width: 100%;
+    max-width: 1350px;
+    margin: 0 auto 15px;
+    text-align: left;
+}
+
+.hero .hero-headline {
+    margin-bottom: 12px;
+}
+
+.hero .hero-description {
+    text-align: left;
+    margin: 0;
+    max-width: 780px;
+}
+
+/* Greeting box spacing */
+
+.hero .slogan-box {
+    margin: 18px auto 16px;
+    padding: 22px 30px;
+}
+
+/* Join button */
+
+.hero > .join-btn {
+    margin: 0 auto;
+    align-self: center;
+    display: inline-block;
+}
+
+
+/* =================================
+   MOBILE RESPONSIVENESS
+================================= */
+
+@media (max-width: 768px) {
+
+    .hero {
+        min-height: 100svh;
+        height: auto;
+        padding: 125px 6% 40px;
+        justify-content: center;
+        background-position: center center;
+    }
+
+    .hero .hero-content {
+        margin-bottom: 15px;
+    }
+
+    .hero .hero-headline {
+        font-size: clamp(2rem, 8vw, 3rem);
+        line-height: 1.15;
+    }
+
+    .hero .hero-description {
+        font-size: 1rem;
+        line-height: 1.5;
+        text-align: left;
+    }
+
+    .hero .slogan-box {
+        width: 100%;
+        max-width: 360px;
+        margin: 20px auto;
+        padding: 20px 15px;
+    }
+
+    .hero > .join-btn {
+        margin: 0 auto;
+        padding: 13px 30px;
+        font-size: 1rem;
+    }
+
+}
+
+
+/* SMALL MOBILE SCREENS */
+
+@media (max-width: 380px) {
+
+    .hero {
+        padding-top: 110px;
+    }
+
+    .hero .hero-headline {
+        font-size: 1.9rem;
+    }
+
+    .hero .hero-description {
+        font-size: 0.9rem;
+    }
+
+}
