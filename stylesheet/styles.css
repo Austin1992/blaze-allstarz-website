@@ -2789,3 +2789,91 @@ input, select, textarea {
     }
 
 }
+
+
+
+/* ================================
+   BLAZE ALLSTARZ BRAND NAVIGATION
+================================ */
+
+.nav-brand {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-shrink: 0;
+}
+
+.nav-brand img {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+    background: transparent;
+}
+
+.nav-brand span {
+    color: #fff;
+    font-size: 1.5rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+
+/* ================================
+   HOMEPAGE HERO HEADLINE
+================================ */
+
+.hero-content {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto 25px;
+    text-align: center;
+}
+
+.hero-headline {
+    color: #fff;
+    font-size: clamp(2rem, 5vw, 4.5rem);
+    font-weight: 900;
+    line-height: 1.12;
+    margin-bottom: 20px;
+}
+
+.hero-headline span {
+    display: block;
+    color: #ed1c24;
+}
+
+.hero-description {
+    color: #fff;
+    font-size: clamp(1rem, 2vw, 1.4rem);
+    line-height: 1.6;
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+
+/* MOBILE NAVIGATION */
+
+@media (max-width: 768px) {
+
+    .nav-brand {
+        gap: 8px;
+    }
+
+    .nav-brand img {
+        width: 48px;
+        height: 48px;
+    }
+
+    .nav-brand span {
+        font-size: 0.95rem;
+    }
+
+    .hero-headline {
+        font-size: 2rem;
+    }
+
+    .hero-description {
+        font-size: 0.95rem;
+    }
+
+}
