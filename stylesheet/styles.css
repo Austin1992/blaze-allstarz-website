@@ -2877,3 +2877,156 @@ input, select, textarea {
     }
 
 }
+
+/* ==========================================
+   BLAZE ALLSTARZ - PREMIUM FOOTBALL HERO
+   ========================================== */
+
+.hero {
+    min-height: 100vh;
+    height: auto;
+    box-sizing: border-box;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: stretch;
+
+    padding: 170px 6% 60px;
+
+    background-size: cover;
+    background-position: center center;
+}
+
+/* HERO HEADLINE */
+
+.hero .hero-content {
+    width: 100%;
+    max-width: 1350px;
+    margin: 0 auto 35px;
+    text-align: left;
+}
+
+.hero .hero-headline {
+    max-width: 1050px;
+
+    font-family: 'Oswald', sans-serif;
+    font-size: clamp(2.5rem, 5vw, 4.8rem);
+
+    font-weight: 900;
+    font-style: italic;
+    line-height: 1.12;
+
+    color: #ffffff;
+
+    text-align: left;
+    margin-bottom: 22px;
+
+    text-shadow: 2px 3px 8px rgba(0,0,0,0.6);
+}
+
+/* RED SECOND LINE */
+
+.hero .hero-headline span {
+    display: block;
+    color: #ed1c24;
+    font-style: italic;
+}
+
+/* SUPPORTING CAPTION */
+
+.hero .hero-description {
+    max-width: 780px;
+
+    color: #ffffff;
+    font-size: clamp(1.1rem, 2vw, 1.6rem);
+
+    font-weight: 700;
+    font-style: italic;
+
+    line-height: 1.45;
+    text-align: left;
+
+    text-shadow: 1px 2px 5px rgba(0,0,0,0.7);
+}
+
+/* GREETING BOX */
+
+.hero .slogan-box {
+    align-self: center;
+
+    width: min(100%, 420px);
+    box-sizing: border-box;
+
+    background: rgba(15,15,15,0.88);
+
+    padding: 26px 35px;
+    margin: 25px auto 30px;
+
+    border-left: 7px solid #ed1c24;
+    border-radius: 8px;
+
+    text-align: center;
+
+    box-shadow: 0 8px 25px rgba(0,0,0,0.35);
+}
+
+/* JOIN FAMILY BUTTON */
+
+.hero > .join-btn {
+    align-self: center;
+
+    padding: 15px 40px;
+    font-size: 1.2rem;
+
+    border-radius: 9px;
+
+    box-shadow: 0 5px 18px rgba(237,28,36,0.35);
+    transition: 0.3s ease;
+}
+
+.hero > .join-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(237,28,36,0.5);
+}
+
+
+/* ==========================================
+   MOBILE RESPONSIVENESS
+   ========================================== */
+
+@media (max-width: 768px) {
+
+    .hero {
+        min-height: 100vh;
+        padding: 140px 6% 45px;
+        background-position: center center;
+    }
+
+    .hero .hero-content {
+        margin-bottom: 25px;
+    }
+
+    .hero .hero-headline {
+        font-size: clamp(2.1rem, 8vw, 3.2rem);
+        line-height: 1.15;
+    }
+
+    .hero .hero-description {
+        font-size: 1rem;
+        line-height: 1.5;
+    }
+
+    .hero .slogan-box {
+        width: 100%;
+        max-width: 380px;
+        padding: 22px 18px;
+        margin: 25px auto;
+    }
+
+    .hero > .join-btn {
+        padding: 13px 30px;
+        font-size: 1rem;
+    }
+
+}
