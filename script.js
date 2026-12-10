@@ -387,12 +387,6 @@ document.addEventListener('DOMContentLoaded', () => {
         image: "images/chile.jpg", 
         category: "appointed"
     },
-    { 
-        name: "Mr Agbale Clifford", 
-        title: "Captain", 
-        image: "images/edoboy.jpg", 
-        category: "appointed"
-    },
     {
         name: "Ms Jennifer Nwogu",
         title: "Welfare Support",
@@ -401,7 +395,7 @@ document.addEventListener('DOMContentLoaded', () => {
      },
     {
         name: "Mr Nnachi Kingsley",
-        title: "Asst. Coach",
+        title: "Captain",
         image: "images/lala.jpg",
         category: "appointed"
      },
@@ -441,12 +435,7 @@ document.addEventListener('DOMContentLoaded', () => {
         image: "images/erik.jpg",
         category: "appointed"
      },
-     {
-        name: "XXXXXXXXXXXXXXX",
-        title: "Medical Officer",
-        image: "",
-        category: "appointed"
-     },
+     
 
      // 3. PAST CHAIRMEN
     { 
