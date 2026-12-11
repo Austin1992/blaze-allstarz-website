@@ -399,6 +399,12 @@ document.addEventListener('DOMContentLoaded', () => {
         image: "images/lala.jpg",
         category: "appointed"
      },
+     {
+        name: "Mr Omabuwa Mene-Ejegi",
+        title: "Assistant Captain",
+        image: "images/Buwa.jpeg",
+        category: "appointed"
+     },
     {
         name: "Mr Obinna Ositadinma Anatogu", 
         title: "Asst. DSS/Provost", 
