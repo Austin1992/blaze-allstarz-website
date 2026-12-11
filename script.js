@@ -402,7 +402,7 @@ document.addEventListener('DOMContentLoaded', () => {
      {
         name: "Mr Omabuwa Mene-Ejegi",
         title: "Assistant Captain",
-        image: "images/Buwa2.jpg",
+        image: "images/omabuwa.jpeg",
         category: "appointed"
      },
     {
